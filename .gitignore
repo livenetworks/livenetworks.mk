@@ -1,5 +1,7 @@
-# Local dependencies & OS metadata
+# Local dependencies, Wrangler cache/secrets & OS metadata
 node_modules/
+.wrangler/
+.dev.vars*
 .DS_Store
 Thumbs.db
 
