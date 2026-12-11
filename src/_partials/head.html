@@ -1,0 +1,37 @@
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESCRIPTION}}">
+    {{ROBOTS_META}}
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+    <!-- Canonical & Bilingual Alternates -->
+    <link rel="canonical" href="https://livenetworks.mk{{PATH}}">
+    <link rel="alternate" hreflang="en" href="https://livenetworks.mk{{ALT_EN}}">
+    <link rel="alternate" hreflang="mk" href="https://livenetworks.mk{{ALT_MK}}">
+    <link rel="alternate" hreflang="x-default" href="https://livenetworks.mk{{ALT_EN}}">
+
+    <!-- Open Graph & Social -->
+    <meta property="og:type" content="{{OG_TYPE}}">
+    <meta property="og:site_name" content="Live Networks">
+    <meta property="og:locale" content="{{OG_LOCALE}}">
+    <meta property="og:locale:alternate" content="{{OG_LOCALE_ALT}}">
+    <meta property="og:title" content="{{TITLE}}">
+    <meta property="og:description" content="{{DESCRIPTION}}">
+    <meta property="og:url" content="https://livenetworks.mk{{PATH}}">
+    <meta property="og:image" content="https://livenetworks.mk{{OG_IMAGE}}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{TITLE}}">
+    <meta name="twitter:description" content="{{DESCRIPTION}}">
+    <meta name="twitter:image" content="https://livenetworks.mk{{OG_IMAGE}}">
+
+    <!-- Preload Self-Hosted Variable Fonts (Primary Heading & Body Subsets) -->
+    {{FONT_PRELOADS}}
+    {{LCP_PRELOAD}}
+
+    <!-- ln-ashlar Presentation Design System (Pinned Release Tag via jsDelivr) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@livenetworks/ashlar@2.8.0/dist/ashlar-landing.css">
+
+    <!-- Live Networks Brand Tokens & Project Styles -->
+    <link rel="stylesheet" href="/assets/css/site.css">

@@ -1,0 +1,40 @@
+<a href="#main-content" id="skip-link">Skip to main content</a>
+<header id="site-header" class="site-header">
+    <div class="landing-container">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="/" class="nav-brand">
+                <img src="/assets/img/logo-horizontal.svg" width="188" height="42" alt="Live Networks">
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="/services/" class="nav-link"{{NAV_SERVICES_CURRENT}}>Services</a></li>
+                <li><a href="/case-studies/" class="nav-link"{{NAV_CASES_CURRENT}}>Case Studies</a></li>
+                <li><a href="/about/" class="nav-link"{{NAV_ABOUT_CURRENT}}>About</a></li>
+                <li><a href="/contact/" class="nav-link"{{NAV_CONTACT_CURRENT}}>Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="{{ALT_LANG_URL}}" class="btn-ghost btn-sm" hreflang="mk" lang="mk" aria-label="Префрли на македонски јазик">
+                    <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    <span>MK</span>
+                </a>
+                <a href="/contact/" class="btn btn-sm">Talk to Us</a>
+                <button type="button" class="btn-ghost btn-sm menu-toggle" data-ln-toggle-for="site-menu" aria-label="Toggle navigation menu">
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-menu-2"></use></svg>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <nav id="site-menu" data-ln-toggle="close" class="collapsible" aria-label="Mobile navigation">
+        <div class="collapsible-body">
+            <ul>
+                <li><a href="/services/"{{NAV_SERVICES_CURRENT}}>Services</a></li>
+                <li><a href="/case-studies/"{{NAV_CASES_CURRENT}}>Case Studies</a></li>
+                <li><a href="/about/"{{NAV_ABOUT_CURRENT}}>About</a></li>
+                <li><a href="/contact/"{{NAV_CONTACT_CURRENT}}>Contact</a></li>
+                <li><a href="{{ALT_LANG_URL}}" hreflang="mk" lang="mk">Македонски (MK)</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Style &amp; Interactivity Showcase | Live Networks</title>
+    <meta name="description" content="Step 1 design system, visual direction, and ln-ashlar interactive components showcase (typewriter, marquee, reveal, tabs, count, accordion).">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+    <!-- Canonical & Bilingual Alternates -->
+    <link rel="canonical" href="https://livenetworks.mk/style-test/">
+    <link rel="alternate" hreflang="en" href="https://livenetworks.mk/style-test/">
+    <link rel="alternate" hreflang="mk" href="https://livenetworks.mk/mk/style-test/">
+    <link rel="alternate" hreflang="x-default" href="https://livenetworks.mk/style-test/">
+
+    <!-- Open Graph & Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Live Networks">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="mk_MK">
+    <meta property="og:title" content="Style &amp; Interactivity Showcase | Live Networks">
+    <meta property="og:description" content="Step 1 design system, visual direction, and ln-ashlar interactive components showcase (typewriter, marquee, reveal, tabs, count, accordion).">
+    <meta property="og:url" content="https://livenetworks.mk/style-test/">
+    <meta property="og:image" content="https://livenetworks.mk/assets/img/hero-home.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Style &amp; Interactivity Showcase | Live Networks">
+    <meta name="twitter:description" content="Step 1 design system, visual direction, and ln-ashlar interactive components showcase (typewriter, marquee, reveal, tabs, count, accordion).">
+    <meta name="twitter:image" content="https://livenetworks.mk/assets/img/hero-home.webp">
+
+    <!-- Preload Self-Hosted Variable Fonts (Primary Heading & Body Subsets) -->
+    <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    
+
+    <!-- ln-ashlar Presentation Design System (Pinned Release Tag via jsDelivr) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@livenetworks/ashlar@2.8.0/dist/ashlar-landing.css">
+
+    <!-- Live Networks Brand Tokens & Project Styles -->
+    <link rel="stylesheet" href="/assets/css/site.css">
+
+</head>
+<body>
+<a href="#main-content" id="skip-link">Skip to main content</a>
+<header id="site-header" class="site-header">
+    <div class="landing-container">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="/" class="nav-brand">
+                <img src="/assets/img/logo-horizontal.svg" width="188" height="42" alt="Live Networks">
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="/services/" class="nav-link">Services</a></li>
+                <li><a href="/case-studies/" class="nav-link">Case Studies</a></li>
+                <li><a href="/about/" class="nav-link">About</a></li>
+                <li><a href="/contact/" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="/mk/style-test/" class="btn-ghost btn-sm" hreflang="mk" lang="mk" aria-label="Префрли на македонски јазик">
+                    <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    <span>MK</span>
+                </a>
+                <a href="/contact/" class="btn btn-sm">Talk to Us</a>
+                <button type="button" class="btn-ghost btn-sm menu-toggle" data-ln-toggle-for="site-menu" aria-label="Toggle navigation menu">
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-menu-2"></use></svg>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <nav id="site-menu" data-ln-toggle="close" class="collapsible" aria-label="Mobile navigation">
+        <div class="collapsible-body">
+            <ul>
+                <li><a href="/services/">Services</a></li>
+                <li><a href="/case-studies/">Case Studies</a></li>
+                <li><a href="/about/">About</a></li>
+                <li><a href="/contact/">Contact</a></li>
+                <li><a href="/mk/style-test/" hreflang="mk" lang="mk">Македонски (MK)</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+<main id="main-content">
+
+    <!-- 1. HERO: Mountain Summit & Backlit Sun Photo Backdrop + ln-typewriter -->
+    <section id="hero" class="hero-section photo-backdrop" data-mode="dark">
+        <figure>
+            <picture>
+                <source type="image/avif" srcset="/assets/img/hero-home-960w.avif 960w, /assets/img/hero-home.avif 1600w" sizes="100vw">
+                <source type="image/webp" srcset="/assets/img/hero-home-960w.webp 960w, /assets/img/hero-home.webp 1600w" sizes="100vw">
+                <img src="/assets/img/hero-home.webp" width="1600" height="900" alt="High alpine mountain peak silhouetted at dawn with the sun glowing directly behind the summit ridge under a deep steel-blue sky." fetchpriority="high">
+            </picture>
+        </figure>
+        <div class="landing-container">
+            <div>
+                <span class="badge live">Proactive Security Artisans &middot; Est. 2016</span>
+                <h1 class="hero-title">We Protect Your Business</h1>
+                <ul data-ln-typewriter data-ln-typewriter-speed="58" data-ln-typewriter-hold="2300">
+                    <li>Before Ransomware Locks Your Operations.</li>
+                    <li>Before Phishing Reaches Employee Inboxes.</li>
+                    <li>Before Bank Warnings Even Go Public.</li>
+                    <li>While You Focus 100% on Your Work.</li>
+                </ul>
+                <p class="hero-lead">Complete delegation of cybersecurity, managed email, ISO/IEC 27001 discipline, and turnkey web infrastructure &mdash; tailored by artisans so your team never wrestles with technical chaos.</p>
+                <div class="hero-actions">
+                    <a href="#visual-direction" class="btn btn-hero btn-glow" data-ln-scroll>
+                        <span>Explore 4 Pillars</span>
+                        <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-arrow-right"></use></svg>
+                    </a>
+                    <a href="#interactive-showcase" class="btn btn-hero btn-outline" data-ln-scroll>See Live Defense Console</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. PARTNERSHIPS & CLIENTS ENDLESS MARQUEE BAND (ln-marquee) -->
+    <section id="partners" class="landing-section-sm pattern-dots" data-surface="sunken">
+        <div class="landing-container">
+            <header class="section-header text-center" data-ln-reveal>
+                <span class="section-eyebrow">Ecosystem &amp; Trust</span>
+                <h2 class="section-title">Technology Partnerships &amp; Protected Clients</h2>
+                <p class="section-lead">Dual compositor-only endless marquee tracks (hover or Tab-focus pauses motion automatically; placeholder slots ready for confirmed partner &amp; client marks).</p>
+            </header>
+        </div>
+
+        <aside aria-label="Technology partnerships">
+            <ul data-ln-marquee>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_1}}</strong>
+                        <span>Endpoint &amp; EDR Partner</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-mail-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_2}}</strong>
+                        <span>Mail Gateway Infrastructure</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_3}}</strong>
+                        <span>Edge &amp; DNS Protection</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-award"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_4}}</strong>
+                        <span>Certification Ecosystem</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_5}}</strong>
+                        <span>Backup &amp; Continuity</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-lock-open"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_6}}</strong>
+                        <span>Cloud Workspace Integration</span>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+
+        <aside aria-label="Clients and business sectors served">
+            <ul data-ln-marquee>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                    <div>
+                        <strong>{{CLIENT_1}}</strong>
+                        <span>Finance &amp; Accounting SME</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                    <div>
+                        <strong>{{CLIENT_2}}</strong>
+                        <span>Regional Distribution &amp; Trade</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                    <div>
+                        <strong>{{CLIENT_3}}</strong>
+                        <span>Manufacturing &amp; Production</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                    <div>
+                        <strong>{{CLIENT_4}}</strong>
+                        <span>Payment &amp; E-Commerce</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                    <div>
+                        <strong>{{CLIENT_5}}</strong>
+                        <span>Professional &amp; Legal Services</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                    <div>
+                        <strong>{{CLIENT_6}}</strong>
+                        <span>Cross-Border Operations</span>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+    </section>
+
+    <!-- 3. FOUR-ELEMENT ATMOSPHERIC BENTO GRID (Ashlar .bento-card + .photo-backdrop + ln-reveal + ln-link) -->
+    <section id="visual-direction" class="landing-section ambient-glow-top">
+        <div class="landing-container">
+            <header class="section-header" data-ln-reveal>
+                <span class="section-eyebrow">Four Pillars &middot; Clickable Bento Cards</span>
+                <h2 class="section-title">One Cohesive Nocturnal Twilight World</h2>
+                <p class="section-lead">Built directly on Ashlar&rsquo;s native <code>.bento-grid</code>, <code>.bento-card</code>, <code>.photo-backdrop</code>, <code>data-ln-reveal</code>, and <code>data-ln-link</code> primitives.</p>
+            </header>
+
+            <ul class="bento-grid">
+                <li class="bento-card bento-span-7 photo-backdrop" data-mode="dark" data-ln-reveal data-ln-link>
+                    <figure>
+                        <picture>
+                            <source type="image/avif" srcset="/assets/img/element-earth-960w.avif 960w, /assets/img/element-earth.avif 1600w" sizes="(min-width: 768px) 58vw, 100vw">
+                            <source type="image/webp" srcset="/assets/img/element-earth-960w.webp 960w, /assets/img/element-earth.webp 1600w" sizes="(min-width: 768px) 58vw, 100vw">
+                            <img src="/assets/img/element-earth.webp" width="1600" height="900" alt="Layered dark volcanic basalt rock strata illuminated by cool twilight blue light." loading="lazy">
+                        </picture>
+                    </figure>
+                    <header class="bento-header">
+                        <span class="badge-pill">Primary Pillar</span>
+                        <h3 class="bento-title"><a href="/services/cybersecurity/">Cybersecurity for SMEs</a></h3>
+                        <p class="bento-desc">Tested backups, endpoint defense, server hardening, vulnerability assessments, and 24/7 watch built on unshakeable bedrock.</p>
+                    </header>
+                    <footer>
+                        <span class="btn btn-sm">
+                            <span>Explore Protection</span>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-arrow-right"></use></svg>
+                        </span>
+                    </footer>
+                </li>
+
+                <li class="bento-card bento-span-5 photo-backdrop" data-mode="dark" data-ln-reveal data-ln-link>
+                    <figure>
+                        <picture>
+                            <source type="image/avif" srcset="/assets/img/element-water-960w.avif 960w, /assets/img/element-water.avif 1600w" sizes="(min-width: 768px) 42vw, 100vw">
+                            <source type="image/webp" srcset="/assets/img/element-water-960w.webp 960w, /assets/img/element-water.webp 1600w" sizes="(min-width: 768px) 42vw, 100vw">
+                            <img src="/assets/img/element-water.webp" width="1600" height="900" alt="Calm, crystal-clear dark water surface with gentle twilight blue ripples on the right." loading="lazy">
+                        </picture>
+                    </figure>
+                    <header class="bento-header">
+                        <span class="badge-pill">Zero Headaches</span>
+                        <h3 class="bento-title"><a href="/services/managed-email/">Managed Email</a></h3>
+                        <p class="bento-desc">A clean inbox on your corporate domain where spam, phishing, and BEC fraud are removed before your team ever sees them.</p>
+                    </header>
+                    <footer>
+                        <span class="btn-outline btn-sm">View Email Security</span>
+                    </footer>
+                </li>
+
+                <li class="bento-card bento-span-5 photo-backdrop" data-mode="dark" data-ln-reveal data-ln-link>
+                    <figure>
+                        <picture>
+                            <source type="image/avif" srcset="/assets/img/element-air-960w.avif 960w, /assets/img/element-air.avif 1600w" sizes="(min-width: 768px) 42vw, 100vw">
+                            <source type="image/webp" srcset="/assets/img/element-air-960w.webp 960w, /assets/img/element-air.webp 1600w" sizes="(min-width: 768px) 42vw, 100vw">
+                            <img src="/assets/img/element-air.webp" width="1600" height="900" alt="High mountain ridge above flowing twilight mist under a deep steel-blue horizon." loading="lazy">
+                        </picture>
+                    </figure>
+                    <header class="bento-header">
+                        <span class="badge-pill">Turnkey Presence</span>
+                        <h3 class="bento-title"><a href="/services/web/">Web Services</a></h3>
+                        <p class="bento-desc">Fast, SEO-ready, fully managed websites where the real work begins after launch &mdash; while your domain stays 100% yours.</p>
+                    </header>
+                    <footer>
+                        <span class="btn-outline btn-sm">View Web Services</span>
+                    </footer>
+                </li>
+
+                <li class="bento-card bento-span-7 photo-backdrop" data-mode="dark" data-ln-reveal data-ln-link>
+                    <figure>
+                        <picture>
+                            <source type="image/avif" srcset="/assets/img/element-forge-960w.avif 960w, /assets/img/element-forge.avif 1600w" sizes="(min-width: 768px) 58vw, 100vw">
+                            <source type="image/webp" srcset="/assets/img/element-forge-960w.webp 960w, /assets/img/element-forge.webp 1600w" sizes="(min-width: 768px) 58vw, 100vw">
+                            <img src="/assets/img/element-forge.webp" width="1600" height="900" alt="Glowing artisan charcoal embers and controlled warm forge flame against deep nocturnal twilight blue." loading="lazy">
+                        </picture>
+                    </figure>
+                    <header class="bento-header">
+                        <span class="badge-pill">Lead Auditor Guidance</span>
+                        <h3 class="bento-title"><a href="/services/iso-27001/">ISO/IEC 27001</a></h3>
+                        <p class="bento-desc">Information security standards forged into daily operational discipline &mdash; led by a certified ISO 9001, 27001 &amp; 42001 auditor.</p>
+                    </header>
+                    <footer>
+                        <span class="btn-outline btn-sm">View ISO/IEC 27001</span>
+                    </footer>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE DEFENSE CONSOLE: Split Layout + Mockup Frame + ln-tabs -->
+    <section id="interactive-showcase" class="landing-section" data-surface="sunken">
+        <div class="landing-container">
+            <div class="split-layout">
+                <div data-ln-reveal>
+                    <span class="section-eyebrow">Interactive UI Architecture</span>
+                    <h2 class="section-title">Proactive Protection You Never Have to Babysit</h2>
+                    <p class="section-lead">Switch between tabs on the right to inspect how our pure HTML/CSS mail gateway preview, proactive model, and auditor credentials present technical mastery in plain business language.</p>
+                    <ul class="checklist">
+                        <li>
+                            <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                            <span>Threats neutralized automatically before reaching employees</span>
+                        </li>
+                        <li>
+                            <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                            <span>Managed mailbox credentials &mdash; you can&rsquo;t give what you don&rsquo;t have</span>
+                        </li>
+                        <li>
+                            <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-check"></use></svg>
+                            <span>Executive &amp; technical reporting ready for auditors and boards</span>
+                        </li>
+                    </ul>
+                    <div class="actions-row">
+                        <a href="#principles" class="btn" data-ln-scroll>Our Four Principles</a>
+                        <a href="#faq" class="btn-outline" data-ln-scroll>Read FAQ</a>
+                    </div>
+                </div>
+
+                <div class="mockup-frame" data-ln-reveal>
+                    <div class="mockup-bar">
+                        <span class="mockup-dot" aria-hidden="true"></span>
+                        <span class="mockup-dot" aria-hidden="true"></span>
+                        <span class="mockup-dot" aria-hidden="true"></span>
+                        <span class="mockup-url">gateway.livenetworks.mk</span>
+                    </div>
+                    <div class="mockup-body">
+                        <section data-ln-tabs data-ln-tabs-default="gateway">
+                            <nav aria-label="Interactive security views">
+                                <button type="button" data-ln-tab="gateway">Clean Inbox</button>
+                                <button type="button" data-ln-tab="proactive">Proactive vs. Reactive</button>
+                                <button type="button" data-ln-tab="standards">ISO Credentials</button>
+                            </nav>
+
+                            <section data-ln-panel="gateway">
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <strong>Urgent IBAN Change &mdash; Supplier Invoice</strong>
+                                            <small>BEC impersonation attempt caught at gateway</small>
+                                        </div>
+                                        <span class="ln-chip error">Blocked</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <strong>Bank Token Verification Notice</strong>
+                                            <small>Phishing wave stopped before official bank warning</small>
+                                        </div>
+                                        <span class="ln-chip error">Quarantined</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <strong>Monthly Financial Statement &amp; Contracts</strong>
+                                            <small>SPF, DKIM &amp; DMARC verified &middot; Delivered cleanly</small>
+                                        </div>
+                                        <span class="ln-chip success">Delivered</span>
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section data-ln-panel="proactive" class="hidden">
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <strong>Typical Market IT (Reactive)</strong>
+                                            <small>Waits for an encrypted server or lost wire transfer before acting</small>
+                                        </div>
+                                        <span class="ln-chip warning">High Risk</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <strong>Live Networks (Proactive)</strong>
+                                            <small>Hardened baselines, tested restores within RPO, and 24/7 watch</small>
+                                        </div>
+                                        <span class="ln-chip success">Protected</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <strong>Ownership &amp; Exit Strategy</strong>
+                                            <small>Your domain and data always belong 100% to your company</small>
+                                        </div>
+                                        <span class="ln-chip info">Zero Lock-In</span>
+                                    </li>
+                                </ul>
+                            </section>
+
+                            <section data-ln-panel="standards" class="hidden">
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <strong>Company Management Systems</strong>
+                                            <small>ISO 9001:2015 &middot; ISO/IEC 27001:2022 &middot; ISO/IEC 20000-1:2018</small>
+                                        </div>
+                                        <span class="ln-chip success">Certified</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <strong>Founder Lead Auditor Scope</strong>
+                                            <small>Dalibor &Scaron;oji&#263; &mdash; Lead Auditor for ISO 9001 &amp; ISO/IEC 27001</small>
+                                        </div>
+                                        <span class="ln-chip info">Lead Auditor</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <strong>AI Management System Scope</strong>
+                                            <small>Certification auditor scope covering ISO/IEC 42001</small>
+                                        </div>
+                                        <span class="ln-chip info">ISO/IEC 42001</span>
+                                    </li>
+                                </ul>
+                            </section>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FOUR CORE PRINCIPLES (Native Ashlar .feature-grid + .feature-card + data-theme colors) -->
+    <section id="principles" class="landing-section">
+        <div class="landing-container">
+            <header class="section-header text-center" data-ln-reveal>
+                <span class="section-eyebrow">Non-Negotiable Philosophy</span>
+                <h2 class="section-title">Four Core Operating Principles</h2>
+                <p class="section-lead">Using Ashlar&rsquo;s built-in <code>.feature-grid-4</code> and <code>.feature-card</code> combined with native <code>data-theme</code> color scopes.</p>
+            </header>
+
+            <ul class="feature-grid feature-grid-4">
+                <li class="feature-card" data-ln-reveal>
+                    <figure aria-hidden="true">
+                        <svg class="ln-icon"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    </figure>
+                    <h3>Complete Delegation</h3>
+                    <p>You hand over technical responsibility 100% and focus entirely on leading your company.</p>
+                </li>
+                <li class="feature-card" data-theme="violet" data-ln-reveal>
+                    <figure aria-hidden="true">
+                        <svg class="ln-icon"><use href="/assets/icons/icons.svg#ln-icon-award"></use></svg>
+                    </figure>
+                    <h3>High Standards</h3>
+                    <p>We don&rsquo;t work with everyone; our clients commit to disciplined security baselines across company devices.</p>
+                </li>
+                <li class="feature-card" data-theme="cyber" data-ln-reveal>
+                    <figure aria-hidden="true">
+                        <svg class="ln-icon"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    </figure>
+                    <h3>Transparency</h3>
+                    <p>Your domain, accounts, and business data belong to you &mdash; documented clearly from day one.</p>
+                </li>
+                <li class="feature-card" data-theme="aurora" data-ln-reveal>
+                    <figure aria-hidden="true">
+                        <svg class="ln-icon"><use href="/assets/icons/icons.svg#ln-icon-lock-open"></use></svg>
+                    </figure>
+                    <h3>Exit Strategy</h3>
+                    <p>You are never locked in. If you ever choose to leave, you leave cleanly with everything that is yours.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 6. OPTIONAL COUNT-UP METRICS DEMO & QUOTE -->
+    <section id="stats" class="landing-section-sm" data-surface="sunken">
+        <div class="landing-container">
+            <header class="section-header text-center" data-ln-reveal>
+                <span class="section-eyebrow">Component Demo: ln-count</span>
+                <h2 class="section-title">Metrics Strip Test ({{STAT_*}} Placeholders)</h2>
+            </header>
+
+            <ul id="stats-list">
+                <li data-ln-reveal>
+                    <strong class="text-gradient"><data value="10" data-ln-count>10</data>+</strong>
+                    <span>Years in Operation</span>
+                    <p>Founded in 2016 in Kumanovo</p>
+                </li>
+                <li data-ln-reveal>
+                    <strong class="text-gradient"><data value="3" data-ln-count>3</data></strong>
+                    <span>ISO Certifications</span>
+                    <p>9001:2015 &middot; 27001:2022 &middot; 20000-1:2018</p>
+                </li>
+                <li data-ln-reveal>
+                    <strong class="text-gradient"><data value="24" data-ln-count>24</data>/7</strong>
+                    <span>Proactive Monitoring</span>
+                    <p>Continuous infrastructure &amp; gateway watch</p>
+                </li>
+                <li data-ln-reveal>
+                    <strong class="text-gradient">{{STAT_4}}</strong>
+                    <span>Optional Metric Slot</span>
+                    <p>Reserved only if an approved figure is chosen</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="quote-sample" class="landing-section-sm">
+        <div class="landing-container-narrow" data-ln-reveal>
+            <h2 class="sr-only">Managed Email Philosophy Quote</h2>
+            <blockquote class="glass-panel">
+                <p>&ldquo;You can&rsquo;t give what you don&rsquo;t have.&rdquo;</p>
+                <footer>
+                    <cite>Live Networks Managed Email Principle</cite>
+                    <span> &mdash; why employees never hold a raw mailbox password that a phishing page could steal.</span>
+                </footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- 7. INTERACTIVE FAQ (ln-accordion) -->
+    <section id="faq" class="landing-section" data-surface="sunken">
+        <div class="landing-container-narrow">
+            <header class="section-header" data-ln-reveal>
+                <span class="section-eyebrow">ln-accordion Coordinator</span>
+                <h2 class="section-title">Interactive Component Checks</h2>
+                <p class="section-lead">Zero custom page JavaScript &mdash; every interaction runs declaratively through <code>ln-ashlar</code> attributes.</p>
+            </header>
+
+            <ul data-ln-accordion id="style-test-accordion" data-ln-reveal>
+                <li>
+                    <header data-ln-toggle-for="faq-test-1" class="accordion-trigger">
+                        <span>Which ln-ashlar interactive components are active on this page?</span>
+                        <svg class="ln-icon ln-chevron" aria-hidden="true">
+                            <use href="/assets/icons/icons.svg#ln-icon-arrow-down"></use>
+                        </svg>
+                    </header>
+                    <section id="faq-test-1" data-ln-toggle="open" class="collapsible">
+                        <div class="collapsible-body">
+                            <p>This page exercises ln-typewriter, ln-marquee (dual counter-rotating tracks), ln-reveal (staggered scroll entrances), ln-tabs, ln-scroll, ln-count, ln-link, ln-accordion, ln-toggle, and ln-obfuscator.</p>
+                        </div>
+                    </section>
+                </li>
+                <li>
+                    <header data-ln-toggle-for="faq-test-2" class="accordion-trigger">
+                        <span>What happens if a visitor prefers reduced motion or disables JavaScript?</span>
+                        <svg class="ln-icon ln-chevron" aria-hidden="true">
+                            <use href="/assets/icons/icons.svg#ln-icon-arrow-down"></use>
+                        </svg>
+                    </header>
+                    <section id="faq-test-2" data-ln-toggle="close" class="collapsible">
+                        <div class="collapsible-body">
+                            <p>Every phrase, partner slot, metric, and section remains present in raw HTML for crawlers. Under prefers-reduced-motion, ticker loops, typewriter erasure, scroll transforms, and count-ups step aside automatically.</p>
+                        </div>
+                    </section>
+                </li>
+                <li>
+                    <header data-ln-toggle-for="faq-test-3" class="accordion-trigger">
+                        <span>How are partner and client logos handled without inventing data?</span>
+                        <svg class="ln-icon ln-chevron" aria-hidden="true">
+                            <use href="/assets/icons/icons.svg#ln-icon-arrow-down"></use>
+                        </svg>
+                    </header>
+                    <section id="faq-test-3" data-ln-toggle="close" class="collapsible">
+                        <div class="collapsible-body">
+                            <p>Partner and client marquee tiles use explicit placeholders tracked in TODO.md until official vendor partnerships and approved client marks or anonymized sectors are confirmed.</p>
+                        </div>
+                    </section>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 8. DARK THEME ISLAND CTA -->
+    <section id="cta" class="landing-section">
+        <div class="landing-container" data-ln-reveal>
+            <article class="cta-box" data-mode="dark">
+                <span class="badge-pill">Step 1 Design &amp; Interactivity Review</span>
+                <h2>Ready to Move to the English Homepage?</h2>
+                <p>Built cleanly on ln-ashlar&rsquo;s shipped CSS with only brand tokens, self-hosted fonts, and thin project-specific rules in site.css.</p>
+                <footer>
+                    <a href="/mk/style-test/" class="btn btn-hero btn-glow" hreflang="mk">
+                        <span>Тестирај ја и МК верзијата</span>
+                        <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-arrow-right"></use></svg>
+                    </a>
+                    <a href="#hero" class="btn btn-hero btn-outline" data-ln-scroll>Back to Top</a>
+                </footer>
+            </article>
+        </div>
+    </section>
+
+</main>
+
+<footer id="site-footer" class="site-footer" data-mode="dark">
+    <div class="landing-container">
+        <div class="footer-grid">
+            <div>
+                <a href="/">
+                    <img src="/assets/img/logo-horizontal.svg" width="188" height="42" alt="Live Networks" loading="lazy">
+                </a>
+                <p>Proactive cybersecurity, managed email, ISO/IEC 27001 guidance, and turnkey web services. Tailored solutions made by artisans since 2016.</p>
+                <address>
+                    <ul>
+                        <li>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-map-pin"></use></svg>
+                            <span>Kumanovo, North Macedonia</span>
+                        </li>
+                        <li>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-phone"></use></svg>
+                            <a data-ln-obfuscator href="gry:+61201606434">+612 01 606 434</a>
+                        </li>
+                        <li>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-mail"></use></svg>
+                            <a data-ln-obfuscator href="znvygb:vasb@yvirargjbexf.zx">vasb@yvirargjbexf.zx</a>
+                        </li>
+                    </ul>
+                </address>
+            </div>
+
+            <nav aria-label="Services">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="/services/cybersecurity/">Cybersecurity</a></li>
+                    <li><a href="/services/managed-email/">Managed Email</a></li>
+                    <li><a href="/services/iso-27001/">ISO/IEC 27001</a></li>
+                    <li><a href="/services/web/">Web Services</a></li>
+                    <li><a href="/services/">All Services</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Company">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="/case-studies/">Case Studies</a></li>
+                    <li><a href="/about/">About Live Networks</a></li>
+                    <li><a href="/contact/">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div id="footer-certifications" class="footer-col">
+                <h4>Certified Standards</h4>
+                <ul>
+                    <li><span class="badge-pill">ISO 9001:2015</span></li>
+                    <li><span class="badge-pill">ISO/IEC 27001:2022</span></li>
+                    <li><span class="badge-pill">ISO/IEC 20000-1:2018</span></li>
+                </ul>
+                <!-- Official certification marks ({{CERT_LOGOS}}) & verifier link ({{CERT_VERIFIER_URL}}) slot tracked in TODO.md -->
+            </div>
+        </div>
+
+        <div>
+            <p>&copy; <time datetime="2016">2016</time>&ndash;<time datetime="2026">2026</time> Live Networks. All rights reserved. Developed with <a href="https://ashlar.software">Ashlar</a>.</p>
+            <nav aria-label="Language switcher">
+                <a href="/style-test/" aria-current="page">English</a>
+                <a href="/mk/style-test/" hreflang="mk" lang="mk">Македонски</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@livenetworks/ashlar@2.8.0/dist/ashlar.iife.js" defer></script>
+
+</body>
+</html>

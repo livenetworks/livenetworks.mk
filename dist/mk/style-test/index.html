@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="mk" data-ln-external-links-label="(се отвора во нов таб)">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <title>Тест на дизајн и интерактивност | Live Networks</title>
+    <meta name="description" content="Верификација на дизајн-системот, кириличната типографија и интерактивните ln-ashlar компоненти (typewriter, marquee, reveal, tabs, modal).">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+
+    <!-- Canonical & Bilingual Alternates -->
+    <link rel="canonical" href="https://livenetworks.mk/mk/style-test/">
+    <link rel="alternate" hreflang="en" href="https://livenetworks.mk/style-test/">
+    <link rel="alternate" hreflang="mk" href="https://livenetworks.mk/mk/style-test/">
+    <link rel="alternate" hreflang="x-default" href="https://livenetworks.mk/style-test/">
+
+    <!-- Open Graph & Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Live Networks">
+    <meta property="og:locale" content="mk_MK">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:title" content="Тест на дизајн и интерактивност | Live Networks">
+    <meta property="og:description" content="Верификација на дизајн-системот, кириличната типографија и интерактивните ln-ashlar компоненти (typewriter, marquee, reveal, tabs, modal).">
+    <meta property="og:url" content="https://livenetworks.mk/mk/style-test/">
+    <meta property="og:image" content="https://livenetworks.mk/assets/img/hero-home.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Тест на дизајн и интерактивност | Live Networks">
+    <meta name="twitter:description" content="Верификација на дизајн-системот, кириличната типографија и интерактивните ln-ashlar компоненти (typewriter, marquee, reveal, tabs, modal).">
+    <meta name="twitter:image" content="https://livenetworks.mk/assets/img/hero-home.webp">
+
+    <!-- Preload Self-Hosted Variable Fonts (Primary Heading & Body Subsets) -->
+    <link rel="preload" href="/assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    
+
+    <!-- ln-ashlar Presentation Design System (Pinned Release Tag via jsDelivr) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@livenetworks/ashlar@2.8.0/dist/ashlar-landing.css">
+
+    <!-- Live Networks Brand Tokens & Project Styles -->
+    <link rel="stylesheet" href="/assets/css/site.css">
+
+</head>
+<body>
+<a href="#main-content" id="skip-link">Прескокни до главната содржина</a>
+<header id="site-header" class="site-header">
+    <div class="landing-container">
+        <nav class="site-nav" aria-label="Главна навигација">
+            <a href="/mk/" class="nav-brand">
+                <img src="/assets/img/logo-horizontal.svg" width="188" height="42" alt="Live Networks">
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="/mk/services/" class="nav-link">Услуги</a></li>
+                <li><a href="/mk/case-studies/" class="nav-link">Студии на случај</a></li>
+                <li><a href="/mk/about/" class="nav-link">За нас</a></li>
+                <li><a href="/mk/contact/" class="nav-link">Контакт</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="/style-test/" class="btn-ghost btn-sm" hreflang="en" lang="en" aria-label="Switch to English">
+                    <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    <span>EN</span>
+                </a>
+                <a href="/mk/contact/" class="btn btn-sm">Разговарајте со нас</a>
+                <button type="button" class="btn-ghost btn-sm menu-toggle" data-ln-toggle-for="site-menu" aria-label="Отвори мени за навигација">
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-menu-2"></use></svg>
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <nav id="site-menu" data-ln-toggle="close" class="collapsible" aria-label="Мобилна навигација">
+        <div class="collapsible-body">
+            <ul>
+                <li><a href="/mk/services/">Услуги</a></li>
+                <li><a href="/mk/case-studies/">Студии на случај</a></li>
+                <li><a href="/mk/about/">За нас</a></li>
+                <li><a href="/mk/contact/">Контакт</a></li>
+                <li><a href="/style-test/" hreflang="en" lang="en">English (EN)</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+
+<main id="main-content">
+
+    <section id="hero" class="hero-section photo-backdrop" data-mode="dark">
+        <figure>
+            <picture>
+                <source type="image/avif" srcset="/assets/img/hero-home-960w.avif 960w, /assets/img/hero-home.avif 1600w" sizes="100vw">
+                <source type="image/webp" srcset="/assets/img/hero-home-960w.webp 960w, /assets/img/hero-home.webp 1600w" sizes="100vw">
+                <img src="/assets/img/hero-home.webp" width="1600" height="900" alt="Висок планински врв во силуета во зори со сонцето кое зрачи директно зад сртот под длабоко челично-сино небо." fetchpriority="high">
+            </picture>
+        </figure>
+        <div class="landing-container">
+            <div>
+                <span class="badge live">Проактивна сајбер-безбедност &middot; Од 2016</span>
+                <h1 class="hero-title">Го штитиме вашиот бизнис</h1>
+                <ul data-ln-typewriter data-ln-typewriter-speed="58" data-ln-typewriter-hold="2300">
+                    <li>Пред ransomware да ја запре вашата работа.</li>
+                    <li>Пред phishing порака да стигне до вработените.</li>
+                    <li>Пред банките воопшто да издадат предупредување.</li>
+                    <li>Додека вие се фокусирате 100% на бизнисот.</li>
+                </ul>
+                <p class="hero-lead">Решенија по мерка изработени од занаетчии &mdash; целосно делегирање на сајбер-безбедноста, менаџираната е-пошта, ISO/IEC 27001 стандардите и веб-инфраструктурата (Далибор Шојиќ, Куманово).</p>
+                <div class="hero-actions">
+                    <a href="#partners" class="btn btn-hero btn-glow" data-ln-scroll>
+                        <span>Партнерства и клиенти</span>
+                        <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-arrow-right"></use></svg>
+                    </a>
+                    <a href="/style-test/" class="btn btn-hero btn-outline" hreflang="en">Full English Showcase</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="landing-section-sm pattern-dots" data-surface="sunken">
+        <div class="landing-container">
+            <header class="section-header text-center" data-ln-reveal>
+                <span class="section-eyebrow">Партнерства и доверба</span>
+                <h2 class="section-title">Технолошки партнери и заштитени клиенти</h2>
+            </header>
+        </div>
+
+        <aside aria-label="Технолошки партнерства">
+            <ul data-ln-marquee>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_1}}</strong>
+                        <span>EDR и заштита на уреди</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-mail-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_2}}</strong>
+                        <span>Mail Gateway инфраструктура</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_3}}</strong>
+                        <span>Edge и DNS заштита</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-award"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_4}}</strong>
+                        <span>Сертификациски екосистем</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_5}}</strong>
+                        <span>Backup и континуитет</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-lock-open"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_6}}</strong>
+                        <span>Cloud интеграција</span>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+    </section>
+
+</main>
+
+<footer id="site-footer" class="site-footer" data-mode="dark" data-ln-external-links-label="(се отвора во нов таб)">
+    <div class="landing-container">
+        <div class="footer-grid">
+            <div>
+                <a href="/mk/">
+                    <img src="/assets/img/logo-horizontal.svg" width="188" height="42" alt="Live Networks" loading="lazy">
+                </a>
+                <p>Проактивна сајбер-безбедност, менаџирана е-пошта, имплементација на ISO/IEC 27001 и целосно менаџирани веб-услуги. Решенија по мерка изработени од занаетчии од 2016 година.</p>
+                <address>
+                    <ul>
+                        <li>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-map-pin"></use></svg>
+                            <span>Куманово, Македонија</span>
+                        </li>
+                        <li>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-phone"></use></svg>
+                            <a data-ln-obfuscator href="gry:+61201606434">+612 01 606 434</a>
+                        </li>
+                        <li>
+                            <svg class="ln-icon ln-icon--sm" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-mail"></use></svg>
+                            <a data-ln-obfuscator href="znvygb:vasb@yvirargjbexf.zx">vasb@yvirargjbexf.zx</a>
+                        </li>
+                    </ul>
+                </address>
+            </div>
+
+            <nav aria-label="Услуги">
+                <h4>Услуги</h4>
+                <ul>
+                    <li><a href="/mk/services/cybersecurity/">Сајбер-безбедност</a></li>
+                    <li><a href="/mk/services/managed-email/">Менаџирана е-пошта</a></li>
+                    <li><a href="/mk/services/iso-27001/">ISO/IEC 27001</a></li>
+                    <li><a href="/mk/services/web/">Веб-услуги</a></li>
+                    <li><a href="/mk/services/">Сите услуги</a></li>
+                </ul>
+            </nav>
+
+            <nav aria-label="Компанија">
+                <h4>Компанија</h4>
+                <ul>
+                    <li><a href="/mk/case-studies/">Студии на случај</a></li>
+                    <li><a href="/mk/about/">За Live Networks</a></li>
+                    <li><a href="/mk/contact/">Контакт</a></li>
+                </ul>
+            </nav>
+
+            <div id="footer-certifications" class="footer-col">
+                <h4>Сертифицирани стандарди</h4>
+                <ul>
+                    <li><span class="badge-pill">ISO 9001:2015</span></li>
+                    <li><span class="badge-pill">ISO/IEC 27001:2022</span></li>
+                    <li><span class="badge-pill">ISO/IEC 20000-1:2018</span></li>
+                </ul>
+                <!-- Место за официјалните логоа ({{CERT_LOGOS}}) и верификацискиот линк ({{CERT_VERIFIER_URL}}) во TODO.md -->
+            </div>
+        </div>
+
+        <div>
+            <p>&copy; <time datetime="2016">2016</time>&ndash;<time datetime="2026">2026</time> Live Networks. Сите права се задржани. Развиено со <a href="https://ashlar.software">Ashlar</a>.</p>
+            <nav aria-label="Избор на јазик">
+                <a href="/style-test/" hreflang="en" lang="en">English</a>
+                <a href="/mk/style-test/" aria-current="page">Македонски</a>
+            </nav>
+        </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@livenetworks/ashlar@2.8.0/dist/ashlar.iife.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Local dependencies & OS metadata
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Raw master generated images (not deployed; optimized WebP/AVIF live in assets/img/)
+images/raw/

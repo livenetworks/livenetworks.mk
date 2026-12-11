@@ -1,0 +1,111 @@
+<!-- @page
+lang: mk
+title: Тест на дизајн и интерактивност | Live Networks
+description: Верификација на дизајн-системот, кириличната типографија и интерактивните ln-ashlar компоненти (typewriter, marquee, reveal, tabs, modal).
+path: /mk/style-test/
+alt_en: /style-test/
+alt_mk: /mk/style-test/
+og_image: /assets/img/hero-home.webp
+robots: noindex, nofollow
+-->
+<!DOCTYPE html>
+<html lang="mk" data-ln-external-links-label="(се отвора во нов таб)">
+<head>
+<!-- @include head -->
+</head>
+<body>
+<!-- @include header -->
+
+<main id="main-content">
+
+    <section id="hero" class="hero-section photo-backdrop" data-mode="dark">
+        <figure>
+            <picture>
+                <source type="image/avif" srcset="/assets/img/hero-home-960w.avif 960w, /assets/img/hero-home.avif 1600w" sizes="100vw">
+                <source type="image/webp" srcset="/assets/img/hero-home-960w.webp 960w, /assets/img/hero-home.webp 1600w" sizes="100vw">
+                <img src="/assets/img/hero-home.webp" width="1600" height="900" alt="Висок планински врв во силуета во зори со сонцето кое зрачи директно зад сртот под длабоко челично-сино небо." fetchpriority="high">
+            </picture>
+        </figure>
+        <div class="landing-container">
+            <div>
+                <span class="badge live">Проактивна сајбер-безбедност &middot; Од 2016</span>
+                <h1 class="hero-title">Го штитиме вашиот бизнис</h1>
+                <ul data-ln-typewriter data-ln-typewriter-speed="58" data-ln-typewriter-hold="2300">
+                    <li>Пред ransomware да ја запре вашата работа.</li>
+                    <li>Пред phishing порака да стигне до вработените.</li>
+                    <li>Пред банките воопшто да издадат предупредување.</li>
+                    <li>Додека вие се фокусирате 100% на бизнисот.</li>
+                </ul>
+                <p class="hero-lead">Решенија по мерка изработени од занаетчии &mdash; целосно делегирање на сајбер-безбедноста, менаџираната е-пошта, ISO/IEC 27001 стандардите и веб-инфраструктурата (Далибор Шојиќ, Куманово).</p>
+                <div class="hero-actions">
+                    <a href="#partners" class="btn btn-hero btn-glow" data-ln-scroll>
+                        <span>Партнерства и клиенти</span>
+                        <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-arrow-right"></use></svg>
+                    </a>
+                    <a href="/style-test/" class="btn btn-hero btn-outline" hreflang="en">Full English Showcase</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="partners" class="landing-section-sm pattern-dots" data-surface="sunken">
+        <div class="landing-container">
+            <header class="section-header text-center" data-ln-reveal>
+                <span class="section-eyebrow">Партнерства и доверба</span>
+                <h2 class="section-title">Технолошки партнери и заштитени клиенти</h2>
+            </header>
+        </div>
+
+        <aside aria-label="Технолошки партнерства">
+            <ul data-ln-marquee>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_1}}</strong>
+                        <span>EDR и заштита на уреди</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-mail-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_2}}</strong>
+                        <span>Mail Gateway инфраструктура</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-globe"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_3}}</strong>
+                        <span>Edge и DNS заштита</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-award"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_4}}</strong>
+                        <span>Сертификациски екосистем</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-shield-check"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_5}}</strong>
+                        <span>Backup и континуитет</span>
+                    </div>
+                </li>
+                <li>
+                    <svg class="ln-icon" aria-hidden="true"><use href="/assets/icons/icons.svg#ln-icon-lock-open"></use></svg>
+                    <div>
+                        <strong>{{PARTNER_6}}</strong>
+                        <span>Cloud интеграција</span>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+    </section>
+
+</main>
+
+<!-- @include footer -->
+</body>
+</html>
